@@ -1,0 +1,21 @@
+name: Idea
+description: Suggest a change to the template
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you post
+      options:
+        - label: This issue contains no real company data
+          required: true

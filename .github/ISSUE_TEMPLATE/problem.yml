@@ -1,0 +1,36 @@
+name: Something went wrong
+description: A step failed, an instruction was unclear or the checker was wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Use made-up names. Please do not paste real company data, passwords or signing links.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which file or step?
+      placeholder: SETUP.md, section 3
+  - type: textarea
+    id: checker
+    attributes:
+      label: Checker output, if it helps
+      description: Read it first. It can show the names of your files.
+      render: text
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      placeholder: macOS 15, Google Drive, Claude Code 2.1
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you post
+      options:
+        - label: This issue contains no real company data
+          required: true

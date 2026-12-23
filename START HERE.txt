@@ -1,0 +1,54 @@
+COMPANY BRAIN TEMPLATE
+Created by Deep Variance
+For a Mac and Google Drive
+
+WHAT IT IS
+One folder that knows your company: who owns it, who works there, what you
+signed, which tools you use and what is due. You ask questions in plain words.
+An AI agent answers with the source, and keeps the folder up to date.
+
+
+WHAT YOU NEED
+1. A Mac with macOS 13 or newer.
+2. Claude Code with a paid Claude plan. The free plan does not include it.
+   Install: https://code.claude.com/docs/en/setup
+   (There is also a desktop app if you do not like the Terminal.)
+3. Google Drive for desktop, signed in to your company account.
+   Download: https://www.google.com/drive/download/
+4. Python 3.9 or newer. Check in the Terminal: python3 --version
+   If your Mac offers to install the command line tools, accept.
+
+
+SET IT UP
+1. Drag the folder "Company Brain" into Google Drive in the Finder.
+   Rename it if you like, for example "Acme Brain".
+2. Right-click the folder and choose "Available offline".
+   Do not skip this. The agent needs the files on your Mac.
+3. Open the Terminal. Type cd and a space, drag the folder into the window,
+   and press Return.
+4. Type claude and press Return. If your Mac asks whether the Terminal may
+   open files in Google Drive, allow it.
+5. Type: Set up this brain
+   Claude Code asks before it runs or changes something. Read it, then allow.
+   The agent asks for your company name and your papers, and does the rest.
+
+Have these ready: incorporation papers, cap table, investor agreements,
+agreements with your team, and a list of the tools you pay for.
+
+
+GOOD TO KNOW
+- Google Docs and Sheets are only links in the folder. The agent cannot read
+  them there. Use File > Download first, and save the copy in the folder.
+- Never put passwords, bank account numbers or Social Security numbers in it.
+  Use a password manager.
+- The agent does not send, sign, pay or delete anything unless you approve
+  that exact action.
+- Anyone you share the Google Drive folder with can read all of it.
+- What the agent reads is sent to the AI provider. Check your plan's privacy
+  settings before you add confidential papers.
+- It is not legal or tax advice.
+
+
+KEEP IT ALIVE
+Once a week, type: Run the weekly health check
+Without this, facts go out of date and people stop trusting it.
